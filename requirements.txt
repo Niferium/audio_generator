@@ -1,0 +1,9 @@
+mlx-audio
+numpy
+huggingface_hub
+git+https://github.com/xocialize/moss-soundeffect-mlx
+ftfy
+regex
+sentencepiece
+transformers
+safetensors
